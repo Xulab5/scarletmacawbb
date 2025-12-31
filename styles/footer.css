@@ -1,0 +1,17 @@
+.text-footer, ul.quick-links a, .text-address{
+	font-size:14px;
+}
+.quick-links{
+	padding-left:0px;
+}
+footer div.row{
+    padding: 20px 25px;
+}
+footer h6{
+	text-transform:uppercase;
+	    font-weight: bold;
+}
+#copyright{
+	font-size:12px;
+	text-align:center
+}

@@ -1,0 +1,142 @@
+:root{
+	--primary-color:#0c5f38;
+	--secondary-color: #4d8c57;
+	--tertiary-color: #eef5db;
+	--black:#1e2b24;
+	--muted-text: #6b7a6e;
+	--white: #f7fbf0;
+}
+html {
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+body{
+	position: relative;
+	font-family: 'Satoshi', sans-serif;
+	background-color: var(--tertiary-color);
+	line-height: 1.6;
+	color:var(--black);
+	font-size: 18px;
+	
+}
+body::before{
+	content: "";
+	position: absolute;
+	display: block;
+	background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../images/bg.jpg);
+    background-size: cover;
+    background-position: center;
+	width: 100%;
+    height: 18%;
+    z-index: -1;
+}
+ul {
+	list-style:none;
+	padding: 0;
+	margin: 0;
+}
+main{
+	/* margin:20px 15px; */
+}
+h1,h2,h3,h4,h5,h6{
+	color:var(--primary-color);
+	font-weight: 700;
+	font-style: normal;
+	letter-spacing: -0.01em;
+}
+
+section{
+	background-color: var(--tertiary-color);
+}
+section >div{
+	padding: 20px 25px;
+}
+a {
+color: var(--black);
+  text-decoration-thickness: 1px;
+  transition: opacity 0.2s;
+  text-decoration: none;
+}
+a:hover {
+  opacity: 0.8;
+  color: var(--primary-color);
+}
+
+/* button style */
+.btn-primary{
+		background-color:var(--primary-color);
+		border-color: var(--primary-color);
+		color: var(--tertiary-color);
+		border-radius: 8px;
+		transition: all 0.3s ease;
+		font-weight: 500; 
+		padding: 12px 24px;
+		border:none;
+		max-width: 225px;
+		width: 100%;
+}
+.btn-primary:hover,.btn-primary:focus,.btn-primary:active
+{
+	
+	background-color: #12693f;
+  	transform: translateY(-2px); /* Lifts the button slightly */
+  	box-shadow: 0 5px 15px rgba(12, 95, 56, 0.3);
+	border-color:transparent;
+}
+
+
+
+
+/* socail media */
+ .social-media .fa-facebook-square{
+	color:#0d6efd;
+}
+.social-media .fa-facebook-square:hover{
+	color:#1556b5
+}
+ .social-media .fa-instagram-square{
+    color: #ad1ca2;
+}
+.fa-instagram-square:hover{
+	color:#ce44c3;
+}
+.header-numbers{
+	font-weight:bold;
+}
+
+section>h2 a{
+	font-weight:normal;
+	color:var(--primary-color);
+}
+section>h2 a:hover{
+	color: black;
+}
+
+.container{
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+
+/*media queries*/
+
+@media (min-width: 992px){
+	body::before{
+        height: 21%;
+    }
+}
+
+@media (min-width: 1200px){
+	
+	
+}
+@media (min-width:1530px) {
+        body::before {
+        height: 26%;
+    }
+}
